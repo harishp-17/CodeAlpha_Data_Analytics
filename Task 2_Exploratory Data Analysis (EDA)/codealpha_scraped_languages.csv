@@ -1,0 +1,676 @@
+Language_Name,Name_Length
+A.NET (A#/A sharp),18
+A-0 System,10
+A+ (A plus),11
+ABAP,4
+ABC,3
+ACC,3
+Accent (Rational Synergy),25
+Action!,7
+ActionScript,12
+Actor,5
+Ada – ISO/IEC 8652,18
+Adenine (Haystack),18
+AdvPL,5
+Agda,4
+Agilent VEE (Keysight VEE),26
+Agora,5
+AIMMS,5
+Aldor,5
+Alef,4
+Algebraic Logic Functional programming language (ALF),53
+ALGOL 58,8
+ALGOL 60,8
+ALGOL 68,8
+ALGOL W,7
+Alice ML,8
+Alma-0,6
+AmbientTalk,11
+Amiga E,7
+AMPL,4
+Analitik,8
+AngelScript,11
+Apache Pig latin,16
+"Apex (Salesforce.com, Inc)",26
+APL,3
+App Inventor for Android's visual block language (MIT App Inventor),67
+AppleScript,11
+APT,3
+Arc,3
+ArkTS,5
+ARexx,5
+Argus,5
+Assembly language (ASM),23
+AssemblyScript,14
+ATS,3
+AutoHotkey,10
+AutoIt,6
+"AutoLISP, Visual LISP",21
+Averest,7
+AWK,3
+Axum,4
+B,1
+Babbage,7
+Ballerina,9
+Bash,4
+BASIC,5
+Batch file (Windows/MS-DOS),27
+bc (basic calculator),21
+BCPL,4
+BeanShell,9
+BETA,4
+BLISS,5
+Blockly,7
+BlooP,5
+Boo,3
+Boomerang,9
+Bosque,6
+C – ISO/IEC 9899,16
+C-- (C minus minus),19
+C++ (C plus plus) – ISO/IEC 14882,33
+C*,2
+C# (C sharp) – ISO/IEC 23270,28
+C/AL,4
+Caché ObjectScript,18
+C Shell (csh),13
+Calcpad,7
+Caml,4
+Carbon,6
+Catrobat,8
+Cayenne (Lennart Augustsson),28
+Cecil,5
+CESIL (Computer Education in Schools Instruction Language),58
+CEEMAC,6
+Céu,3
+Ceylon,6
+CFEngine,8
+Cg (High-Level Shader/Shading Language [HLSL]),46
+Ch,2
+Chapel (Cascade High Productivity Language),43
+Charm,5
+CHICKEN,7
+CHILL,5
+CHIP-8,6
+ChucK,5
+Cilk (also Cilk++ and Cilk plus),32
+Claire,6
+Clarion,7
+Clean,5
+Clipper,7
+CLIPS,5
+CLIST,5
+Clojure,7
+CLU,3
+CMS-2,5
+COBOL – ISO/IEC 1989,20
+CobolScript – COBOL Scripting language,38
+Cobra,5
+CoffeeScript,12
+ColdFusion,10
+COMAL,5
+COMIT,5
+Common Intermediate Language (CIL),34
+Common Lisp (also known as CL),30
+COMPASS,7
+Component Pascal,16
+COMTRAN,7
+Concurrent Pascal,17
+Constraint Handling Rules (CHR),31
+Control Language,16
+"Coq, renamed Rocq",17
+"CORAL, Coral 66",15
+CorVision,9
+COWSEL,6
+CPL,3
+Cryptol,7
+Crystal,7
+Csound,6
+Cuneiform,9
+Curl,4
+Curry,5
+Cybil,5
+Cyclone,7
+Cypher Query Language,21
+Cython,6
+D (also known as dlang),23
+Dart,4
+Darwin,6
+DataFlex,8
+Datalog,7
+DATATRIEVE,10
+dBase,5
+dc,2
+DCL (DIGITAL Command Language),30
+Delphi,6
+DIBOL,5
+DinkC,5
+Dog,3
+Draco,5
+DRAKON,6
+Dylan,5
+DYNAMO,6
+DAX (Data Analysis Expressions),31
+E,1
+Ease,4
+Easy PL/I,9
+EASYTRIEVE PLUS,15
+ECMAScript,10
+Edinburgh IMP,13
+EGL,3
+Eiffel,6
+ELAN,4
+Elixir,6
+Elm,3
+Emacs Lisp,10
+Emerald,7
+Epigram,7
+EPL (Easy Programming Language),31
+Erlang,6
+es,2
+Escher,6
+ESPOL,5
+Esterel,7
+Etoys,5
+Euclid,6
+Euler,5
+Euphoria,8
+EusLisp Robot Programming Language,34
+CMS EXEC (EXEC),15
+EXEC 2,6
+Executable UML,14
+Ezhil,5
+F,1
+F# (F sharp),12
+F*,2
+Factor,6
+Fantom,6
+FAUST,5
+FFP,3
+fish,4
+Fjölnir,7
+FL,2
+Flavors,7
+Flex,4
+Flix,4
+FlooP,5
+FLOW-MATIC (B0),15
+FOCAL (Formulating On-Line Calculations in Algebraic Language/FOrmula CALculator),81
+FOCUS,5
+FOIL,4
+FORMAC (FORMula MAnipulation Compiler),38
+@Formula,8
+Forth,5
+Fortran – ISO/IEC 1539,22
+Fortress,8
+FoxBase/FoxPro,14
+FP,2
+Franz Lisp,10
+Futhark,7
+Game Maker Language,19
+GameMonkey Script,17
+General Algebraic Modeling System (GAMS),40
+GAP,3
+G-code,6
+GDScript (Godot),16
+Geometric Description Language (GDL),36
+GEORGE,6
+Gleam,5
+OpenGL Shading Language (GLSL),30
+GNU E,5
+GNU Guile (GNU Ubiquitous Intelligent Language for Extensions),62
+GNU Octave,10
+Go,2
+Go!,3
+Game Oriented Assembly Lisp (GOAL),34
+Gödel,5
+Golo,4
+Good Old Mad (GOM),18
+Google Apps Script,18
+Gosu,4
+GOTRAN (IBM 1620),17
+General Purpose Simulation System (GPSS),40
+GraphTalk (Computer Sciences Corporation),41
+GRASS,5
+Grasshopper,11
+Groovy (by Apache),18
+Hack,4
+HAGGIS,6
+HAL/S,5
+Halide (programming language),29
+Hamilton C shell,16
+Harbour,7
+Hartmann pipelines,18
+Haskell,7
+Haxe,4
+Hermes,6
+High Level Assembly (HLA),25
+High Level Shader Language (HLSL),33
+Hollywood,9
+HolyC (TempleOS),16
+Hop,3
+Hope,4
+Hopscotch,9
+Hume,4
+HyperTalk,9
+Hy,2
+IBM Basic assembly language and successors,42
+IBM Informix-4GL,16
+IBM RPG,7
+Icon,4
+IDL,3
+Idris,5
+Inform,6
+Instruction List,16
+Io,2
+ISLISP,6
+J,1
+J# (J sharp),12
+J++ (J plus plus),17
+JADE,4
+Jai,3
+JAL,3
+Janus (concurrent constraint programming language),50
+Janus (time-reversible computing programming language),54
+JASS,4
+Java,4
+JavaFX Script,13
+JavaScript,10
+JCL,3
+JEAN,4
+Jess,4
+Join Java,9
+JOSS,4
+Joule,5
+JOVIAL,6
+Joy,3
+jq,2
+JScript,7
+JScript .NET,12
+Julia,5
+Jython,6
+K,1
+Kaleidoscope,12
+Karel,5
+KEE,3
+Kent Recursive Calculator (KRC),31
+KiXtart,7
+Klerer-May System,17
+Knowledge Interchange Format (KIF),34
+Kodu,4
+Kojo,4
+Kotlin,6
+KRL,3
+KRL (KUKA Robot Language),25
+KRYPTON,7
+KornShell (ksh),15
+Kv (Kivy),9
+LabVIEW,7
+Ladder,6
+Language H,10
+LANSA,5
+Lasso,5
+LC-3,4
+Lean,4
+Legoscript,10
+LIL,3
+LilyPond,8
+Limbo,5
+LINC,4
+Lingo,5
+LINQ,4
+LIS,3
+LISA,4
+Lisp – ISO/IEC 13816,20
+Lithe,5
+Little b,8
+LiveCode,8
+LiveScript,10
+LLL,3
+Logo,4
+Logtalk,7
+LotusScript,11
+LPC,3
+LSE,3
+LSL,3
+Lua,3
+Lucid,5
+Lustre,6
+LYaPAS,6
+Lynx,4
+M Formula language,18
+M4,2
+Machine code,12
+MAD (Michigan Algorithm Decoder),32
+MAD/I,5
+Magik,5
+Magma,5
+Maple,5
+MAPPER (now part of BIS),24
+MARK-IV (now VISION:BUILDER),28
+Mary,4
+MASM Microsoft Assembly x86,27
+MATLAB,6
+MATH-MATIC,10
+Maude system,12
+Max (Max Msp – Graphical Programming Environment),49
+Maxima (see also Macsyma),25
+MaxScript internal language 3D Studio Max,41
+Maya (MEL),10
+MDL,3
+Mercury,7
+Mesa,4
+MHEG-5 (Interactive TV programming language),44
+Microcode,9
+Microsoft Power Fx,18
+MIIS,4
+MIMIC,5
+Mirah,5
+Miranda,7
+MIVA Script,11
+ML,2
+Model 204,9
+Modelica,8
+Modula,6
+Modula-2,8
+Modula-3,8
+Mohol,5
+Mojo,4
+MOO,3
+Mortran,7
+Mouse,5
+MPD,3
+MSL,3
+MUMPS,5
+MuPAD,5
+Mystic Programming Language (MPL),33
+Napier88,8
+NASM,4
+Neko,4
+NELIAC,6
+Nemerle,7
+NESL,4
+Net.Data,8
+NetLogo,7
+NetRexx,7
+NewLISP,7
+NEWP,4
+Newspeak,8
+NewtonScript,12
+Nial,4
+Nim,3
+Nix (system configuring language),33
+Nord Programming Language (NPL),31
+Not eXactly C (NXC),19
+Not Quite C (NQC),17
+Nu,2
+Nullsoft Scriptable Install System (NSIS),41
+NWScript,8
+NXT-G,5
+o:XML,5
+Oak,3
+Oberon,6
+OBJ2,4
+Object Lisp,11
+ObjectLOGO,10
+Object REXX,11
+Object Pascal,13
+Objective-C,11
+Obliq,5
+OCaml,5
+occam,5
+occam-π,7
+OmniMark,8
+Opa,3
+Opal,4
+Open Programming Language (OPL),31
+OpenCL,6
+OpenEdge Advanced Business Language (ABL),41
+OpenQASM,8
+OPS5,4
+OptimJ,6
+Orc,3
+ORCA/Modula-2,13
+Oriel,5
+Orwell,6
+Oxygene,7
+Oz,2
+P,1
+P4,2
+P′′,3
+ParaSail,8
+PARI/GP,7
+Pascal – ISO 7185,17
+Pascal Script,13
+PCASTL,6
+PCF,3
+PDL,3
+PEARL,5
+PeopleCode,10
+Perl,4
+Pharo,5
+PHP,3
+Pico,4
+Picolisp,8
+Pict,4
+Pike,4
+PILOT,5
+Pipelines,9
+Pizza,5
+PL-11,5
+PL/0,4
+PL/B,4
+PL/C,4
+PL/I – ISO 6160,15
+PL/M,4
+PL/P,4
+PL/S,4
+PL/SQL,6
+PL360,5
+PLANC,5
+Plankalkül,10
+Planner,7
+PLEX,4
+PLEXIL,6
+Plus,4
+Pony,4
+POP-11,6
+POP-2,5
+PostScript,10
+PortablE,8
+POV-Ray SDL,11
+PowerBuilder – 4GL GUI application generator from Sybase,56
+Powerhouse,10
+PowerShell,10
+PPL,3
+Processing,10
+Processing.js,13
+Prograph,8
+Project Verona,14
+Prolog,6
+PROMAL,6
+Promela,7
+PROSE modeling language,23
+PROTEL,6
+Pro*C,5
+Pure,4
+Pure Data,9
+PureScript,10
+Python,6
+Q (programming language from Kx Systems),40
+Q#,2
+Qalb,4
+.QL,3
+QPL,3
+QtScript,8
+QuakeC,6
+Quantum Computation Language,28
+R,1
+R++,3
+Racket,6
+Raku,4
+RAPID,5
+Rapira,6
+Ratfiv,6
+Ratfor,6
+rc,2
+Reason,6
+REBOL,5
+Red,3
+Redcode,7
+REFAL,5
+ReScript,8
+REXX,4
+Rocq (former name: Coq),23
+ROOP,4
+RPG,3
+RPL,3
+RSL,3
+RTL/2,5
+Ruby,4
+Rust,4
+S,1
+S-Lang,6
+S-PLUS,6
+S2,2
+S3,2
+SA-C,4
+SabreTalk,9
+SAIL,4
+SAKO,4
+SAS,3
+SASL,4
+Sather,6
+Sawzall,7
+SBL,3
+Scala,5
+Scheme,6
+Scilab,6
+Scratch,7
+ScratchJr,9
+Script.NET,10
+Sed,3
+Seed7,5
+Self,4
+SenseTalk,9
+SequenceL,9
+Serpent,7
+SETL,4
+Short Code,10
+SIGNAL,6
+SiMPLE,6
+SIMPOL,6
+SIMSCRIPT,9
+Simula,6
+Simulink,8
+SISAL,5
+SKILL,5
+SLIP,4
+SMALL,5
+Smalltalk,9
+SML,3
+Snap!,5
+SNOBOL (SPITBOL),16
+Snowball,8
+SOL,3
+Solidity,8
+SOPHAEROS,9
+Source,6
+SPARK,5
+Speakeasy,9
+Speedcode,9
+SPIN,4
+SP/k,4
+SPL,3
+SPS,3
+SQL,3
+SQR,3
+Squeak,6
+Squirrel,8
+SR,2
+S/SL,4
+Starlogo,8
+Stata,5
+Stateflow,9
+Strand,6
+Strongtalk,10
+Structured Text,15
+Subtext,7
+SuperCollider,13
+Superplan,9
+SuperTalk,9
+Swift (Apple programming language),34
+Swift (parallel scripting language),35
+SYCL,4
+SYMPL,5
+T,1
+TACL,4
+TADS (Text Adventure Development System),40
+TAL,3
+tcl (aka tcl/tk ),17
+Tea,3
+TECO (Text Editor and Corrector),32
+TELCOMP,7
+TeX,3
+TIE,3
+"TMG (TransMoGrifier), compiler-compiler",39
+Tom,3
+Topspeed (Clarion),18
+TPU (Text Processing Utility),29
+Trac,4
+T-SQL (Transact-SQL),20
+TTM,3
+Transcript (LiveCode),21
+TTCN (Tree and Tabular Combined Notation),41
+Turing,6
+TUTOR (PLATO Author Language),29
+TXL,3
+TypeScript,10
+Tynker,6
+Ubercode,8
+UCSD Pascal,11
+Umple,5
+Unicon,6
+Uniface,7
+UNITY,5
+UnrealScript,12
+V (also known as vlang),23
+Vala,4
+Verse,5
+Vim script,10
+Viper (Ethereum/Ether (ETH)),28
+Visual DataFlex,15
+Visual DialogScript,19
+Visual FoxPro,13
+Visual J++ (Visual J plus plus),31
+Visual LISP,11
+Visual Objects,14
+Visual Prolog,13
+"WATFIV, WATFOR (WATerloo FORtran IV)",36
+WebAssembly,11
+Whiley,6
+Wolfram Language,16
+Wyvern,6
+X++ (X plus plus/Microsoft Dynamics AX),39
+X10,3
+XBL,3
+XC (targets XMOS architecture),30
+XL,2
+Xod,3
+Xojo,4
+XOTcl,5
+XPL,3
+XPL0,4
+XQuery,6
+XSB,3
+XSLT,4
+Xtend,5
+Yorick,6
+YQL,3
+Z++,3
+Z shell,7
+"Zebra, ZPL, ZPL2",16
+ZetaLisp,8
+Zig,3
+Zonnon,6
+ZOPL,4
+ZPL,3
